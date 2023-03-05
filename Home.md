@@ -21,6 +21,6 @@ There are 11 arguments available for this function:
 An example command line would be
 `WSmedpower(nsims = 5000, boots = 0, MCsamples = 0, alpha = 0.05, N = 100, corm = .22, cory = .32, aest = -.44, best = -.34, cest = .39, dest = 0)`
 
-This sets the file to run 5000 simulations. When both boots and MCsamples are set the zero, only the joint significance method will be output. F[Fossum & Montoya (2022)](https://psyarxiv.com/5tm2x/) suggests that the joint significance method provides a good approximation to power for the percentile bootstrap confidence interval if regression assumptions are met. 
+This sets the file to run 5000 simulations. When both boots and MCsamples are set the zero, only the joint significance method will be output. [Fossum & Montoya (2022)](https://psyarxiv.com/5tm2x/) suggests that the joint significance method provides a good approximation to power for the percentile bootstrap confidence interval if regression assumptions are met. 
 
 The output of this function provides 3 numbers: JointSig, Bootstrap, and MonteCarlo. These are the proportion of significant indirect effects for the Joint Significance Test, Percentile Bootstrap Confidence Interval, and Monte Carlo Confidence interval respectively. These numbers are output as proportions, so an output of .90 would be 90% power. 
